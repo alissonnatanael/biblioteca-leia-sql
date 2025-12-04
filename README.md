@@ -1,19 +1,19 @@
-# 📚 Sistema de Empréstimos da Biblioteca Leia+
+#  Sistema de Empréstimos da Biblioteca Leia+
 
 Repositório contendo scripts SQL utilizados na atividade AV4.
 
-## 🛠️ Tecnologias
+##  Tecnologias
 - MySQL Workbench
 - SQL
 
-## 📁 Arquivos incluídos
+##  Arquivos incluídos
 - schema.sql → criação das tabelas
 - insert.sql → inserção de dados
 - select.sql → consultas
 - update.sql → atualizações
 - delete.sql → exclusões
 
-## ▶️ Como usar
+##  Como usar
 1. Execute `schema.sql`
 2. Execute `insert.sql`
 3. Teste as consultas em `select.sql`
